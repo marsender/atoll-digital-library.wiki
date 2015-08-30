@@ -13,4 +13,4 @@
 * Access to the full index of search fields
 
 ### Demo
-See [Atoll Digital Library](http://www.atoll-digital-library.org/index.php?language=2) project home page.
+See [Atoll Digital Library](http://atoll-digital-library.org/en) project home page.
